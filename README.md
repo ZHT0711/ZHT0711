@@ -9,7 +9,7 @@
 
 东北大学在读，开发日常使用的工具、编辑器插件和校园应用。关注原生桌面体验、输入效率，以及能长期维护的个人工作环境。
 
-[个人网站](https://zht0711.github.io/Firefly-hyde/about/) · [软件项目](#软件项目) · [编辑器与输入法](#编辑器与输入法)
+[个人网站](https://zht0711.github.io/Firefly-hyde/about/) · [Codeberg](https://codeberg.org/skowosy) · [配置索引](CONFIGURATION-INDEX.md) · [软件项目](#软件项目)
 
 ## 软件项目
 
@@ -23,11 +23,11 @@
 
 ## 编辑器与输入法
 
-把每天使用的工具调顺手，也记录配置背后的取舍。
+把每天使用的工具调顺手，也记录配置背后的取舍。日常配置备份集中在 [Codeberg](https://codeberg.org/skowosy)，Emacs、Neovim 和 Rime 保留 GitHub 与 Codeberg 两个入口。
 
-- [Emacs 配置](https://github.com/ZHT0711/.emacs.d)：日常编辑与开发环境。
-- [Neovim 配置](https://github.com/ZHT0711/nvim.config)：Lua 配置与插件组合。
-- [Rime / zamo](https://github.com/ZHT0711/zamo)：个人输入方案、词库与词辅。
+- Emacs：[GitHub](https://github.com/ZHT0711/.emacs.d) · [Codeberg](https://codeberg.org/skowosy/.emacs.d)。
+- Neovim：[GitHub](https://github.com/ZHT0711/nvim.config) · [Codeberg](https://codeberg.org/skowosy/nvim.config)。
+- Rime / zamo：[GitHub](https://github.com/ZHT0711/zamo) · [Codeberg](https://codeberg.org/skowosy/zamo)。
 - [Rime 词辅脚本](https://github.com/ZHT0711/word-aux-filter-lua-For-Rime)：独立 Lua 脚本。
 
 <details>
