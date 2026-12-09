@@ -46,4 +46,4 @@ git push codeberg main
 
 Codeberg 的本地 Git 写入需要自行配置其 HTTPS 凭据或 SSH 公钥。网页上的登录状态不会自动替代命令行认证。
 
-本索引只列出公开仓库。完整的个人迁移记录和私有仓库地址保存在本机 `Documents/forge-migration-20261204/配置迁移索引.md`。
+本索引只列出公开仓库。
